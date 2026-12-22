@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+tinytuya.json
+devices.json
+snapshot.json
+config.local.json
+.env
+.env.*

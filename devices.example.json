@@ -1,0 +1,9 @@
+[
+  {
+    "name": "WiFi 5001",
+    "id": "YOUR_DEVICE_ID",
+    "key": "YOUR_LOCAL_KEY",
+    "ip": "192.168.1.X",
+    "version": "3.5"
+  }
+]
